@@ -3,13 +3,13 @@ margin: 0px;
 background-color: #ffffff;
 }
 TD.topbar {
-background-image: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable3mod.com/top-background-fable3.jpg);
+background-image: url(https://assets.fable3mod.com/fable3mod.com/top-background-fable3.jpg);
 }
 TD.topbar A {
 color: white;
 }
 TD.sidebar {
-background-image: url(https://pub-55b43e9b8d624769bc634e7f87252764.r2.dev/fable3mod.com/side-background-fable3.jpg);
+background-image: url(https://assets.fable3mod.com/fable3mod.com/side-background-fable3.jpg);
 background-repeat: no-repeat;
 background-color: #000000;
 }
